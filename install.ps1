@@ -26,7 +26,7 @@ Write-Pony "No standalone Windows installer yet (pure-Zig runtime; Windows binar
 Write-Pony ""
 Write-Pony "Install ponytail on Windows via the plugin marketplace, which wires the"
 Write-Pony "lifecycle hooks for you through bin/ponytail-launch (no Node required):"
-Write-Pony "  /plugin marketplace add EugOT/ponytail"
+Write-Pony "  /plugin marketplace add Eugene3dotdev/ponytail"
 Write-Pony "  /plugin install ponytail@ponytail"
 Write-Pony ""
 Write-Pony "macOS / Linux: run install.sh for the native Zig binaries."

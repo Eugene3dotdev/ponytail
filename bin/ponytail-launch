@@ -20,7 +20,7 @@
 # Pure-Zig runtime: this launcher is host-automation shell, not application logic.
 set -uo pipefail
 
-REPO="EugOT/ponytail"
+REPO="Eugene3dotdev/ponytail"
 NAME="${1:-}"
 [ -n "$NAME" ] || { echo "ponytail-launch: missing binary name" >&2; exit 2; }
 shift || true
