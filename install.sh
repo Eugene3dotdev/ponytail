@@ -14,8 +14,8 @@
 # itself, in pure shell, rather than exec'ing an installer binary.
 #
 # One-line install:
-#   curl -fsSL https://raw.githubusercontent.com/EugOT/ponytail/main/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/EugOT/ponytail/main/install.sh | bash -s -- --force
+#   curl -fsSL https://raw.githubusercontent.com/Eugene3dotdev/ponytail/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Eugene3dotdev/ponytail/main/install.sh | bash -s -- --force
 #
 # Local clone:
 #   bash install.sh [flags]      # builds from source if `zig` is present,
@@ -31,7 +31,7 @@
 
 set -euo pipefail
 
-REPO="EugOT/ponytail"
+REPO="Eugene3dotdev/ponytail"
 BIN_PREFIX="ponytail"
 
 # The six runtime binaries `zig build` produces (no `-install`, no `*-claw`):
